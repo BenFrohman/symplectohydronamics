@@ -1,5 +1,7 @@
 # Symplectohydrodynamics · FSymHD
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23632778.svg)](https://doi.org/10.5281/zenodo.23632778)
+
 [![Lean certificate](https://github.com/BenFrohman/symplectohydronamics/actions/workflows/certify.yml/badge.svg)](https://github.com/BenFrohman/symplectohydronamics/actions/workflows/certify.yml) [![Lean 4](https://github.com/BenFrohman/symplectohydronamics/actions/workflows/lean.yml/badge.svg)](https://github.com/BenFrohman/symplectohydronamics/actions/workflows/lean.yml)
 
 Observatory source and working archive for **Benjamin Stanley Frohman** — research catalog, living timeline, consulting aperture, hosted at **`symplectorilabs.com`**.
@@ -89,3 +91,7 @@ Human-readable terms: [license.html](license.html). Legal files: [LICENSE](LICEN
 JAMA / JNS papers linked from the prior-research tab remain under their publishers’ copyrights. The resume PDF is a personal CV and is not licensed for third-party commercial republication.
 
 Contact: `frohmanbenjamin@gmail.com` · GitHub `BenFrohman` · X `@Frohmanian`
+
+## Citation
+
+Please cite [CITATION.cff](CITATION.cff) and the published Zenodo record: [10.5281/zenodo.23632778](https://doi.org/10.5281/zenodo.23632778).
